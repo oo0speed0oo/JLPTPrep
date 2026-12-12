@@ -1,16 +1,18 @@
 # JLPTPrep 🇯🇵
 
-> *Built by a foreigner living in Japan, studying for the JLPT every day.*
+> *Built by a foreigner living in Japan who is studying for the JLPT.*
 
-JLPTPrep is a native iOS app for studying Japanese at the N5 and N4 levels. Multiple choice quizzes, kanji practice, vocabulary drills, and grammar rules — all in one app, driven by CSV data so content is easy to update and expand.
+JLPTPrep is a native iOS app for studying Japanese at the N5 and N4 levels. Multiple choice quizzes, kanji practice, vocabulary drills, grammar rules, flashcards and a spaced-repetition deck, all in one app, driven by CSV data so content is easy to update and expand.
 
-**This is not a prototype.** It runs on my iPhone and I use it daily to study for JLPT N4.
+It runs on my own iPhone. It is not on the App Store.
 
 ---
 
 ## 📱 Screenshots
 
-> *Coming soon*
+Real simulator screenshots are coming. Until then there are **design previews** on the portfolio page. They are drawn from this app's SwiftUI code, using real questions and grammar rules from the N4 grammar file:
+
+👉 https://212english.com/portfolio/jlptprep-iphone.html
 
 ---
 
@@ -24,6 +26,9 @@ JLPTPrep is a native iOS app for studying Japanese at the N5 and N4 levels. Mult
 - **Translation support** — translate any question or answer choice instantly via Apple's Translation API
 - **Score tracking** — every quiz result saved with grade (Excellent / Good / Pass / Try Again)
 - **Study time tracking** — cumulative time logged per quiz file and per session
+- **Flashcards**, plus a **spaced-repetition (SRS) deck** graded Again / Hard / Good / Easy
+- **Notes, bookmarks and a Review Mistakes list**
+- **Optional AI helper** — turn your own notes into new questions using an API key you enter yourself (no key is stored in this repository)
 - **CSV-driven content** — add or update questions by editing a spreadsheet, no code changes needed
 
 ---
@@ -44,8 +49,8 @@ JLPTPrep is a native iOS app for studying Japanese at the N5 and N4 levels. Mult
 - SwiftUI
 - Apple Translation API
 - CSV data files (no backend, no internet required)
-- Xcode 15+
-- iOS 17+
+- Xcode (recent version)
+- The iOS deployment target is set in the Xcode project (currently 26.2)
 
 ---
 
@@ -69,6 +74,7 @@ JLPTPrep/
 ├── CSVParser.swift            # Robust CSV parser (handles quotes, multiline)
 ├── Question.swift             # Question model
 └── QuizRoute.swift            # NavigationStack route enum
+(and about 15 more Swift files: flashcards, SRS, notes, bookmarks)
 ```
 
 ---
@@ -76,15 +82,15 @@ JLPTPrep/
 ## 🚀 Getting Started
 
 ### Requirements
-- Xcode 15+
-- iOS 17+ device or simulator
+- A recent Xcode
+- An iPhone or simulator that meets the project's deployment target
 - A Mac to build
 
 ### Run It
 
 ```bash
-git clone https://github.com/oo0speed0oo/Quiz_Marker_IOS.git
-cd Quiz_Marker_IOS
+git clone https://github.com/oo0speed0oo/JLPTPrep.git
+cd JLPTPrep
 open Quiz_Marker_IOS.xcodeproj
 ```
 
@@ -107,8 +113,9 @@ question_number,unit_number,chapter_number,grammar_ref,question,choice_a,choice_
 - [x] Score + study time tracking
 - [x] In-quiz translation (Apple Translation API)
 - [ ] N3 content
-- [ ] Flashcard mode
-- [ ] Spaced repetition (SRS)
+- [x] Flashcard mode
+- [x] Spaced repetition (SRS)
+- [x] Notes and bookmarks
 - [ ] App Store release
 
 ---
@@ -116,10 +123,10 @@ question_number,unit_number,chapter_number,grammar_ref,question,choice_a,choice_
 ## 👤 Author
 
 **Michael Placido** — English teacher turned iOS developer, Saitama, Japan 🇯🇵
-Currently JLPT N5. Building this app to reach N4 and beyond.
+Studying for JLPT N3. Building this app to learn and to practise.
 
 - GitHub: [@oo0speed0oo](https://github.com/oo0speed0oo)
-- Email: Mpfx01@gmail.com
+- Email: mpfx01@gmail.com
 
 ---
 
